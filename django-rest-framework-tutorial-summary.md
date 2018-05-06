@@ -31,3 +31,5 @@ model 을 새로 추가하면 db를 다시 migrate해야된다.
 특정 request에 권한이 필요하다면 permission 모듈을 통해 특정 행동에 대해 인증을 요구할 수 있다.
 
 Browsable API를 이용하여 Django에서 제공하는 login from을 사용할 수 있다.
+
+permissions.py에서 permissions모듈을 이용해 커스텀 permission을 만들 수 있다. 
