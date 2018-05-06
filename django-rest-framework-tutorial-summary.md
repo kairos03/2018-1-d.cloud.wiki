@@ -35,6 +35,7 @@ Browsable API를 이용하여 Django에서 제공하는 login from을 사용할 
 
 permissions.py에서 permissions모듈을 이용해 커스텀 permission을 만들 수 있다. 
 
+
 pagenation을 통해 한페이지에 제공되는 정보를 여러개로 나눌수 있다.
 ```python
 setting.py
@@ -45,3 +46,9 @@ REST_FRAMEWORK = {
 }
 ...
 ```
+
+ViewSet은 엔지니어가 모델 설계에만 집중할 수 있도록 자동적으로 뷰를 만들어주는 기능을 한다.
+ViewSet은 `read`나 `update`같은 기능만 제공하고, `get`이나 `put`과 같은 기능을 제공하지 않는다는 점을 제외하면 view와 같습니다.
+ViewSet 클래스는 마지막 순간에 뷰 집합으로 인스턴스화 될 때, 일반적으로 URL conf를 정의하는 복잡성을 처리하는 Router 클래스를 사용하여 메소드 핸들러 세트에만 바인딩됩니다.
+
+ViewSet을 사용하면 개발을 단축시키고 urls패턴을 단순화할 수 있지만 View를 사용할 때 만큼 명시적으로 보이지 않습니다. 두개의 Trade-off를 잘 고려해서 선택해야합니다.
