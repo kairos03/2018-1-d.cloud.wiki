@@ -27,3 +27,7 @@ view를 함수, 클래스로 구성할 수 있다.
 클래스로 구현하면 `mixins`, `generic`을 이용하여 views를 간단하게 구현할 수 있다. 
 model 을 새로 추가하면 db를 다시 migrate해야된다.
 
+특정 request에 정보가 추가로 필요하다면 특정 행동(ex. create)에 대해 추가로 요청되는 정보를 함수 안에 지정해 줘야 한다. 
+특정 request에 권한이 필요하다면 permission 모듈을 통해 특정 행동에 대해 인증을 요구할 수 있다.
+
+Browsable API를 이용하여 Django에서 제공하는 login from을 사용할 수 있다.
