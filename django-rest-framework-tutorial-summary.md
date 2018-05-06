@@ -30,6 +30,18 @@ model 을 새로 추가하면 db를 다시 migrate해야된다.
 특정 request에 정보가 추가로 필요하다면 특정 행동(ex. create)에 대해 추가로 요청되는 정보를 함수 안에 지정해 줘야 한다. 
 특정 request에 권한이 필요하다면 permission 모듈을 통해 특정 행동에 대해 인증을 요구할 수 있다.
 
+
 Browsable API를 이용하여 Django에서 제공하는 login from을 사용할 수 있다.
 
 permissions.py에서 permissions모듈을 이용해 커스텀 permission을 만들 수 있다. 
+
+pagenation을 통해 한페이지에 제공되는 정보를 여러개로 나눌수 있다.
+```python
+setting.py
+...
+REST_FRAMEWORK = {
+    'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.PageNumberPagination',
+    'PAGE_SIZE': 10
+}
+...
+```
