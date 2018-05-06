@@ -1,4 +1,4 @@
-settings.py에서 INSTALLED_APPS에 'rest_framework'를 추가해야 rest를 사용할 수 있다. 
+`settings.py`에서 INSTALLED_APPS에 'rest_framework'를 추가해야 rest를 사용할 수 있다. 
 
 Models에는 입력 받을 필드들을 정의 한다.
 
