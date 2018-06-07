@@ -42,6 +42,14 @@ request body : None
 example : localhost/list/hoho/hello.txt
 explain : 로그인한 유저 <username>/hoho/hello.txt 파일 삭제
 
+### Move or Copy
+View : FileCopyMove
+Method: POST
+Parameter : old_path, new_path
+request body : {'method' : 'cp' or 'mv'}
+example : localhost/list/hoho.txt&hoho/hello.txt
+explain : 로그인한 유저 <username>/hoho.txt 파일을 <username>/hoho/hello.txt로 옮김 
+
 # Agile
 ## User Story
 https://www.slideshare.net/JunyiSong1/scrum-on-user-story
