@@ -18,6 +18,14 @@ request body : { 'file' : <file> }
 example : localhost/list/hoho/
 explain : 로그인한 유저 <username>/hoho/에 파일 업로드
 
+### Make Directory
+View : FileList
+Method : PUT
+Parameter : path(folder)
+request body : None
+example : localhost/list/hoho/
+explain : 로그인한 유저 <username>/hoho/ 폴더 생성
+
 ### Download
 View : FileDetail
 Method: GET
